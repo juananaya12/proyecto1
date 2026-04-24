@@ -1,0 +1,11 @@
+*.db
+.states
+assets/external/
+*.py[cod]
+.web
+# .gitignore
+venv/
+__pycache__/
+.reflex/
+.web/
+PROG-IV
